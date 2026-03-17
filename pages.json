@@ -1,0 +1,25 @@
+{
+  "pages": [
+    {
+      "id": "page_001",
+      "title": "How It Works",
+      "handle": "how-it-works",
+      "body_html": "<h1>How A Thread Apart Works</h1><p>Our platform connects creators with premium brand partnerships and custom merchandise opportunities.</p><h2>The Three-Tier System</h2><ol><li><strong>Creator Marketplace:</strong> Curated creators share their audiences and niche expertise</li><li><strong>Brand Campaigns:</strong> Agencies and brands commission content and products</li><li><strong>Revenue Share:</strong> Creators earn commission on every campaign and product sale</li></ol>",
+      "published_at": "2026-03-16T00:00:00Z"
+    },
+    {
+      "id": "page_002",
+      "title": "Creator Benefits",
+      "handle": "creator-benefits",
+      "body_html": "<h1>Why Join A Thread Apart</h1><p>We make it simple for creators to monetize their audience without the complexity of e-commerce or agency management.</p><h2>Key Benefits</h2><ul><li>Zero platform fees on your storefront</li><li>Direct brand partnerships matched to your niche</li><li>Custom merchandise options with our production partners</li><li>Transparent reporting and real-time earnings dashboard</li><li>Dedicated creator support and onboarding</li></ul>",
+      "published_at": "2026-03-16T00:00:00Z"
+    },
+    {
+      "id": "page_003",
+      "title": "Brand Solutions",
+      "handle": "brand-solutions",
+      "body_html": "<h1>Partner With Our Creator Community</h1><p>Connect with authentic creators whose audiences align with your brand values.</p><h2>Our Services</h2><ul><li>Creator Matching & Vetting</li><li>Campaign Design & Management</li><li>Custom Merchandise Production</li><li>Performance Reporting & ROI Analysis</li><li>Creator Relationship Management</li></ul>",
+      "published_at": "2026-03-16T00:00:00Z"
+    }
+  ]
+}

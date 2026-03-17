@@ -1,0 +1,30 @@
+{
+  "name": "a-thread-apart-dashboard",
+  "version": "1.0.0",
+  "description": "Automated Shopify product and page management via GitHub Actions",
+  "main": "index.js",
+  "scripts": {
+    "sync:products": "node scripts/sync-products.js",
+    "sync:pages": "node scripts/sync-pages.js",
+    "validate:products": "node scripts/validate-products.js",
+    "validate:pages": "node scripts/validate-pages.js",
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [
+    "shopify",
+    "github-actions",
+    "ci-cd",
+    "automation",
+    "a-thread-apart"
+  ],
+  "author": "A Thread Apart",
+  "license": "MIT",
+  "dependencies": {
+    "axios": "^1.6.0",
+    "dotenv": "^16.0.0"
+  },
+  "devDependencies": {},
+  "engines": {
+    "node": ">=18.0.0"
+  }
+}

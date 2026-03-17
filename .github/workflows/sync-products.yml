@@ -1,0 +1,32 @@
+name: Sync Products to Shopify
+
+on:
+  push:
+    branches:
+      - main
+    paths:
+      - 'products.json'
+
+jobs:
+  sync-products:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout code
+        uses: actions/checkout@v4
+
+      - name: Set up Node.js
+        uses: actions/setup-node@v4
+        with:
+          node-version: '18'
+
+      - name: Install dependencies
+        run: npm install
+
+      - name: Sync products to Shopify
+        env:
+          SHOPIFY_STORE_URL: ${{ secrets.SHOPIFY_STORE_URL }}
+          SHOPIFY_ADMIN_API_TOKEN: ${{ secrets.SHOPIFY_ADMIN_API_TOKEN }}
+        run: npm run sync:products
+
+      - name: Log sync completion
+        run: echo "Products synced to ${{ secrets.SHOPIFY_STORE_URL }} at $(date -u +'%Y-%m-%dT%H:%M:%SZ')"

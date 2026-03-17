@@ -1,0 +1,81 @@
+{
+  "products": [
+    {
+      "id": "prod_001",
+      "title": "Premium Creator T-Shirt",
+      "description": "High-quality, comfortable t-shirt perfect for personal branding and audience merchandise.",
+      "vendor": "A Thread Apart",
+      "type": "Apparel",
+      "images": [
+        {
+          "src": "https://cdn.shopify.com/placeholder-product-1.jpg",
+          "alt": "Premium Creator T-Shirt"
+        }
+      ],
+      "variants": [
+        {
+          "title": "Small / Black",
+          "sku": "TSHIRT-S-BLK",
+          "price": "29.99",
+          "weight": 0.4,
+          "weightUnit": "kg"
+        },
+        {
+          "title": "Medium / Black",
+          "sku": "TSHIRT-M-BLK",
+          "price": "29.99",
+          "weight": 0.4,
+          "weightUnit": "kg"
+        },
+        {
+          "title": "Large / Black",
+          "sku": "TSHIRT-L-BLK",
+          "price": "29.99",
+          "weight": 0.4,
+          "weightUnit": "kg"
+        }
+      ],
+      "tags": [
+        "creator",
+        "merchandise",
+        "apparel",
+        "branded"
+      ]
+    },
+    {
+      "id": "prod_002",
+      "title": "Branded Hoodie",
+      "description": "Premium hoodie with custom creator branding for year-round comfort.",
+      "vendor": "A Thread Apart",
+      "type": "Apparel",
+      "images": [
+        {
+          "src": "https://cdn.shopify.com/placeholder-product-2.jpg",
+          "alt": "Branded Hoodie"
+        }
+      ],
+      "variants": [
+        {
+          "title": "Small / Charcoal",
+          "sku": "HOODIE-S-CHAR",
+          "price": "59.99",
+          "weight": 0.6,
+          "weightUnit": "kg"
+        },
+        {
+          "title": "Medium / Charcoal",
+          "sku": "HOODIE-M-CHAR",
+          "price": "59.99",
+          "weight": 0.6,
+          "weightUnit": "kg"
+        }
+      ],
+      "tags": [
+        "creator",
+        "merchandise",
+        "apparel",
+        "hoodie"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,17 @@
+node_modules/
+npm-debug.log
+.env
+.env.local
+.env.*.local
+.DS_Store
+dist/
+build/
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.cache/
+.parcel-cache
+package-lock.json
+yarn.lock

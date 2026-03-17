@@ -1,0 +1,32 @@
+name: Sync Pages to Shopify
+
+on:
+  push:
+    branches:
+      - main
+    paths:
+      - 'pages.json'
+
+jobs:
+  sync-pages:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout code
+        uses: actions/checkout@v4
+
+      - name: Set up Node.js
+        uses: actions/setup-node@v4
+        with:
+          node-version: '18'
+
+      - name: Install dependencies
+        run: npm install
+
+      - name: Sync pages to Shopify
+        env:
+          SHOPIFY_STORE_URL: ${{ secrets.SHOPIFY_STORE_URL }}
+          SHOPIFY_ADMIN_API_TOKEN: ${{ secrets.SHOPIFY_ADMIN_API_TOKEN }}
+        run: npm run sync:pages
+
+      - name: Log sync completion
+        run: echo "Pages synced to ${{ secrets.SHOPIFY_STORE_URL }} at $(date -u +'%Y-%m-%dT%H:%M:%SZ')"
